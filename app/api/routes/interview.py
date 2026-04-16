@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends
 from app.core.deps import get_user_id
 from app.schemas.interview import CreateInterview
 from fastapi.responses import FileResponse
-from app.services.interview_service import create_session, start_session, end_session
+from app.services.interview_service import create_session, end_session
 from app.services.interview_service import start_interview_service
 from app.services.interview_service import submit_answer
 from app.services.interview_service import generate_interview_report
