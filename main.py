@@ -4,7 +4,7 @@ from app.api.routes import interview
 
 app = FastAPI()
 
-
+app.router.redirect_slashes = False  # 🔥 IMPORTANT FIX
 app.include_router(interview.router, prefix="/interviews", tags=["Interviews"])
 app.include_router(auth.router, prefix="/auth", tags=["Auth"])
 
